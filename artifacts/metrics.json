@@ -1,0 +1,15 @@
+{
+  "dataset_samples": 430,
+  "unique_groups": 130,
+  "train_samples": 252,
+  "validation_samples": 92,
+  "test_samples": 86,
+  "micro_f1": 0.5775,
+  "macro_f1": 0.5822,
+  "micro_precision": 0.6613,
+  "micro_recall": 0.5125,
+  "subset_accuracy": 0.4302,
+  "threshold": 0.27,
+  "split_strategy": "grouped_train_validation_test",
+  "refit_samples": 430
+}
